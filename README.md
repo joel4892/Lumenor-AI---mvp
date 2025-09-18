@@ -121,4 +121,97 @@ docker run -p 8000:8000 lumenor-mvp
 synthetic_patient_data.csv
 
 enhanced_synthetic_patient_data.csv
-(used for internal MVP testing)
+(used for internal MVP testing
+
+
+
+First off, thank you for considering contributing to Lumenor AI. This project is early-stage but ambitious: building compliance-first synthetic data pipelines for regulated industries.
+
+We want clean, modular contributions that move the MVP forward without over-engineering.
+
+
+---
+
+📦 Getting Started
+
+1. Fork & clone repo
+
+git clone https://github.com/<your-username>/lumenor-mvp.git
+cd lumenor-mvp
+
+
+2. Set up virtual environment
+
+python3 -m venv venv
+source venv/bin/activate   # (Linux/Mac)
+venv\Scripts\activate      # (Windows)
+
+
+3. Install dependencies
+
+pip install -r requirements.txt
+
+
+4. Run locally
+
+uvicorn app.main:app --reload
+
+→ API docs: http://127.0.0.1:8000/docs
+
+
+
+
+---
+
+🐳 Running with Docker
+
+docker build -t lumenor-mvp .
+docker run -p 8000:8000 lumenor-mvp
+
+
+---
+
+✅ Contribution Guidelines
+
+Stick to modular code (services, utils, routers separated).
+
+Follow PEP8 style guide.
+
+All new features should include basic tests in tests/.
+
+Keep commits atomic and descriptive (e.g., feat: add QC metrics for synthetic data).
+
+
+
+---
+
+🔄 Workflow
+
+1. Create a feature branch:
+
+git checkout -b feature/<feature-name>
+
+
+2. Make your changes.
+
+
+3. Run tests locally.
+
+
+4. Push to your fork and open a PR.
+
+
+
+
+---
+
+📝 Roadmap Reference
+
+MVP tasks are tracked under GitHub Issues and the project board. Please pick tasks that are not already assigned.
+
+
+---
+
+💡 Suggestions
+
+If you have an idea beyond the roadmap, open an issue first. We’re avoiding scope creep — remember, MVP first, Wall Street echo later.
