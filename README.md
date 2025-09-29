@@ -215,3 +215,26 @@ MVP tasks are tracked under GitHub Issues and the project board. Please pick tas
 💡 Suggestions
 
 If you have an idea beyond the roadmap, open an issue first. We’re avoiding scope creep — remember, MVP first, Wall Street echo later.
+
+
+
+/
+├─ services/
+│  ├─ api/
+│  │  ├─ pyproject.toml
+│  │  ├─ src/api/__init__.py
+│  │  ├─ src/api/main.py        # your entrypoint (fixed below)
+│  │  └─ tests/test_root.py
+│  └─ model-serving/
+├─ infra/
+│  └─ terraform/
+├─ tools/
+│  └─ scripts/bump_version.sh
+├─ docs/
+├─ .github/workflows/ci.yml
+├─ .pre-commit-config.yaml
+├─ .gitignore
+├─ VERSION
+└─ README.md
+
+
